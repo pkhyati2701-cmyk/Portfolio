@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | Pratham Portfolio</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='achievements.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='nav.css') }}">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <div class="logo">Pratham</div>
+
+    <!-- MENU BUTTON -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="nav-links">
+
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/services">Services</a>
+        <a href="/achievements">Achievements</a>
+        <a href="/contact">Contact</a>
+
+    </nav>
+
+</header>
+    <!-- ================= ACHIEVEMENTS ================= -->
+<section id="achievements" class="achievements">
+
+    <h2>My Achievements</h2>
+    <p class="subtitle">Some highlights of my journey</p>
+
+    <div class="achievements-grid">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='photos/3242b428-6036-4f08-aa7d-950a133c48b4.jpg') }}" class="achievement-img">
+            <h3>♟️ Chess Competition</h3>
+            <p>Participated in competitions and improved strategy skills.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='photos/703a7d8e-1100-46a3-a805-022998cf84de.jpg') }}" class="achievement-img">
+            <h3>🧮 Abacus Winner</h3>
+            <p>2nd Runner-Up in National Level Abacus Competition.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/9e8e63af-31b0-49c0-be13-bfd51a2c67bf.jpg') }}" class="achievement-img">
+            <h3>💻 Web Projects</h3>
+            <p>Created multiple websites using Flask and Python.</p>
+        </div>
+
+        
+
+<!-- Card 4 -->
+        <div class="card">
+   <img src="{{ url_for('static', filename='photos/a3d591b1-1341-4b40-ad04-086bfac14f57.jpg') }}" 
+     class="achievement-img portrait"
+     onclick="openPopup(this.src)">
+
+
+    <h3>🖥️ Computer Certificate</h3>
+    
+    <p>
+        Successfully earned a certificate in computer studies, 
+        gaining knowledge in programming, basic software, and IT skills.
+    </p>
+</div>
+
+
+
+<!-- Card 8 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/db56f6a9-cf7f-43d7-9472-dd62b7562e6d.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>🥉 IOF Reasoning Olympiad</h3>
+    
+    <p>
+        Secured a Bronze Medal in the International Olympiad Foundation (IOF) 
+        Reasoning Exam, demonstrating strong logical thinking and problem-solving skills.
+    </p>
+</div>
+
+
+<!-- Card 9 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/eac1872a-aa5f-44a7-9508-257870ba6c23.jpg') }}" 
+         class="achievement-img portrait"
+         onclick="openPopup(this.src)">
+         
+    <h3>🏅 Community Certificate</h3>
+    
+    <p>
+        Received a certificate from my community (Samaj) for active participation 
+        and contribution in community events and activities.
+    </p>
+</div>
+
+<!-- Card 10 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/6f3c9e29-a1e0-4709-bf6e-7a275ef6e835.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>♟️ Rotary Club Chess Tournament</h3>
+    
+    <p>
+        Secured 2nd Rank in a Rotary Club Chess Tournament, 
+        demonstrating strategic thinking and competitive skills.
+    </p>
+</div>
+
+<!-- Card 10 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/31565e82-6c3b-4adf-8404-d3505f724131.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>♟️ Rotary Club Chess Tournament</h3>
+    
+    <p>
+        Secured 3rd Rank in a Rotary Club Chess Tournament, 
+        demonstrating strategic thinking and competitive skills.
+    </p>
+</div>
+
+
+<!-- Card 11 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/80a7f594-3ed4-416b-beb1-5a944061d941.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>💃 Garba Competition – Queen's Lake</h3>
+    
+    <p>
+        Won a prize in a Garba competition held at Queen's Lake, 
+        showcasing cultural talent, rhythm, and energetic performance.
+    </p>
+</div>
+
+
+
+<!-- Card 12 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/e4027fc9-c5ed-440b-afe8-b77a4a92e5e9.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>♟️ SGFI Chess Tournament</h3>
+    
+    <p>
+        Secured 3rd Rank in SGFI Chess Tournament (Sabarkantha District) 
+        and achieved 14th Rank at the State Level, showcasing advanced 
+        strategic thinking and competitive excellence.
+    </p>
+</div>
+
+  <!-- Card 13 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/profile.jpeg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>♟️ Children’s University Chess Tournament</h3>
+    
+    <p>
+        Secured 6th Rank in the Children’s University Chess Tournament 
+        held in Gandhinagar, demonstrating strong analytical and 
+        competitive skills.
+    </p>
+</div>
+
+<!-- Card 14 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/7e9b271c-25e4-4a55-a1ba-b8ce4931dcfc.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>🏆 Vapi Chess Tournament (Open Category)</h3>
+    
+    <p>
+        Received a trophy and certificate in the Vapi Chess Tournament 
+        (Open Category), competing against strong players and showcasing 
+        advanced strategic gameplay.
+    </p>
+</div>
+
+     <!-- Card 15 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/12f1752b-4be8-4665-bb86-82dabb31f6b6.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>🥉 Takshshila School Chess Tournament</h3>
+    
+    <p>
+        Secured 3rd Rank in Takshshila School Chess Tournament 
+        (Open Category), competing against skilled players and 
+        demonstrating strong strategic gameplay.
+    </p>
+</div>
+
+<!-- Card 16 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/28cf7508-3bd2-46af-9c40-8a6de7a017fc.jpg') }}" 
+         class="achievement-img portrait"
+         onclick="openPopup(this.src)">
+         
+    <h3>🥇 1st Rank – Khelmahakum Chess Tournament</h3>
+    
+    <p>
+        Secured 1st Rank at Taluka Level in the Khelmahakum Chess Tournament 
+        and received a certificate for outstanding performance and strategic skills.
+    </p>
+</div>
+
+
+
+<!-- Card 17 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/da788eae-f890-4155-9b93-0122f7d0ad47.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>🥇 1st Rank – Community Chess Tournament</h3>
+    
+    <p>
+        Secured 1st Rank in a community (Samaj) chess tournament, 
+        demonstrating strong strategic thinking and competitive excellence.
+    </p>
+</div>
+
+
+<!-- Card 18 -->
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/ed8bb4a3-2fea-462a-8c59-c84a49f35cf8.jpg') }}" 
+         class="achievement-img"
+         onclick="openPopup(this.src)">
+         
+    <h3>♟️ FIDE Rated Player (Rapid & Blitz)</h3>
+    
+    <p>
+        Achieved official FIDE rating in Rapid and Blitz formats, 
+        competing in rated tournaments and demonstrating advanced 
+        competitive chess skills.
+    </p>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/baea8c9e-b612-4be4-af05-d9e145fc795e.jpg') }}" class="achievement-img">
+    <h3>🧠 GK Quiz Champion</h3>
+    <p>Secured 1st rank in General Knowledge Quiz competition organized by my community.</p>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/6535ee9d-ff00-4717-b1af-f812b07dbac5.jpg') }}" class="achievement-img">
+    <h3>♟️ Khelmahakum Chess Tournament</h3>
+    <p>Secured 3rd rank in Khelmahakum Chess Tournament, showcasing strong competitive performance.</p>
+</div>
+
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/c2ff8f71-9519-4af5-bc0a-19fbce0eb04b.jpg') }}" class="achievement-img">
+    <h3>🏆 Community Chess Champion</h3>
+    <p>Secured 1st rank in chess tournament organized by my community (Samag).</p>
+</div>
+
+
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/9abde896-d96f-49f4-af69-93a8ba9c766e.jpg') }}" class="achievement-img">
+    <h3>♟️ FIDE Rated Tournament Participation</h3>
+    <p>
+        Participated in the <strong>1st Diamond City All India Rapid & Blitz Rating Chess Tournament - 2025</strong>,
+        gaining competitive experience in FIDE-rated events.
+    </p>
+</div>
+
+
+
+<!-- Card: Rashtragaan Certificate -->
+
+         <div class="card">
+    <img src="{{ url_for('static', filename='photos/86ee8819-b9e4-4d10-b20d-347c31b53cfe.jpg') }}" class="achievement-img">
+   
+    <h3>🇮🇳 Rashtragaan Certificate</h3>
+    
+    <p>
+        Received a certificate for participating in <strong>Rashtragaan</strong>, 
+        an initiative by the Ministry of Culture to mark 
+        <strong>Azadi Ka Amrit Mahotsav (15 August 2021)</strong>, 
+        showing respect and unity for the nation.
+    </p>
+
+</div>
+
+
+<!-- Card: Cube Competition Gold Medal -->
+
+<div class="card">
+    <img src="{{ url_for('static', filename='photos/6c2226b7-f365-4a5e-9a56-67f15f97a05b.jpg') }}" class="achievement-img">
+         
+    <h3>🥇 Cube Competition Champion</h3>
+    
+    <p>
+        Won the <strong>Gold Medal</strong> in a Cube Competition, 
+        showcasing excellent speed, focus, and problem-solving skills 
+        in solving Rubik’s Cube.
+    </p>
+
+
+</div>
+
+    </div>
+
+</section>
+
+<!-- ================= PHOTO GALLERY ================= -->
+<section class="gallery">
+
+    <h2>My Gallery</h2>
+    <p class="gallery-subtitle">My Achievements & Memories</p>
+
+    <div class="gallery-container">
+
+        <!-- Photo 1 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/3242b428-6036-4f08-aa7d-950a133c48b4.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/c2ff8f71-9519-4af5-bc0a-19fbce0eb04b.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/6535ee9d-ff00-4717-b1af-f812b07dbac5.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/baea8c9e-b612-4be4-af05-d9e145fc795e.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 5 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/6f3c9e29-a1e0-4709-bf6e-7a275ef6e835.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 6 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/da788eae-f890-4155-9b93-0122f7d0ad47.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 7 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/28cf7508-3bd2-46af-9c40-8a6de7a017fc.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 8 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/12f1752b-4be8-4665-bb86-82dabb31f6b6.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 9 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/7e9b271c-25e4-4a55-a1ba-b8ce4931dcfc.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 10 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/profile.jpeg') }}" alt="">
+        </div>
+
+
+        <!-- Photo 1 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/e4027fc9-c5ed-440b-afe8-b77a4a92e5e9.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 2 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/80a7f594-3ed4-416b-beb1-5a944061d941.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 3 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/31565e82-6c3b-4adf-8404-d3505f724131.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 4 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/eac1872a-aa5f-44a7-9508-257870ba6c23.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 5 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/db56f6a9-cf7f-43d7-9472-dd62b7562e6d.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 6 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='images/9e8e63af-31b0-49c0-be13-bfd51a2c67bf.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 7 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/703a7d8e-1100-46a3-a805-022998cf84de.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 8 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/ed8bb4a3-2fea-462a-8c59-c84a49f35cf8.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 9 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/9abde896-d96f-49f4-af69-93a8ba9c766e.jpg') }}" alt="">
+        </div>
+
+        <!-- Photo 10 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/6c2226b7-f365-4a5e-9a56-67f15f97a05b.jpg') }}" alt="">
+        </div>
+
+
+ <!-- Photo 10 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/86ee8819-b9e4-4d10-b20d-347c31b53cfe.jpg') }}" alt="">
+        </div>
+         <!-- Photo 10 -->
+        <div class="gallery-card">
+            <img src="{{ url_for('static', filename='photos/a3d591b1-1341-4b40-ad04-086bfac14f57.jpg') }}" alt="">
+        </div>
+
+      
+
+
+
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo / About -->
+        <div class="footer-about">
+            <h2>Pratham</h2>
+            <p>Building modern web experiences with clean design and powerful backend.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/projects">Projects</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+            <a href="/achievements">Achievements</a>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+            <h3>Follow Me</h3>
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">📸</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Patel Pratham Ayushkumar. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

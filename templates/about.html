@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Pratham Portfolio</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+
+    <!-- CSS -->
+
+<link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='nav.css') }}">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <div class="logo">Pratham</div>
+
+    <!-- MENU BUTTON -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="nav-links">
+
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/services">Services</a>
+        <a href="/achievements">Achievements</a>
+        <a href="/contact">Contact</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section class="about-section reveal">
+    <div class="container about-wrapper">
+        <div class="about-image">
+            <div class="photo-container">
+                <img src="{{ url_for('static', filename='images/WhatsApp Image 2025-12-31 at 6.40.00 PM.jpeg') }}" 
+                     alt="Pratham Profile" class="morph-photo">
+            </div>
+        </div>
+
+        <div class="about-content">
+            <span class="badge">Full-Stack Developer</span>
+            <h1>About <span class="highlight-text">Me</span></h1>
+            <p>
+                Hi, I’m <strong>Patel Pratham Ayushkumar</strong>, a passionate
+                <span class="highlight-text">Python & Flask Developer</span> focused on building modern,
+                responsive, and scalable web applications.
+            </p>
+            <p>
+                I enjoy turning ideas into real-world digital solutions using clean UI design,
+                efficient backend logic, and structured development practices.
+            </p>
+            <div class="about-buttons">
+                <a href="/projects" class="btn">View Projects</a>
+                <a href="/contact" class="btn-outline">Contact Me</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="skills">
+
+    <h2>Technical Skills</h2>
+    <p class="skills-subtitle">Technologies I work with</p>
+
+    <div class="skills-grid">
+        <div class="skill">Python</div>
+        <div class="skill">Flask</div>
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript (Basics)</div>
+        <div class="skill">REST APIs</div>
+    </div>
+
+</section>
+<!-- ================= COMPUTER KNOWLEDGE ================= -->
+<section class="experience">
+
+     
+
+    <h2>Computer Knowledge</h2>
+    <p class="experience-subtitle">My learning experience</p>
+
+
+    <div class="experience-container">
+
+        <div class="exp-card">
+            <h3>Code Master Technology</h3>
+            <span class="exp-year">2 Years Experience</span>
+            <p class="exp-desc">
+                I have gained computer knowledge and programming skills from Code Master Technology,
+                where I learned the basics of Python, HTML, CSS, and web development.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= EDUCATION ================= -->
+<section class="education">
+
+    <h2>Education</h2>
+    <p class="education-subtitle">My academic journey</p>
+
+    <div class="education-container">
+
+        <div class="edu-card">
+            <h3>Secondary School (Class 7)</h3>
+            <span class="edu-year">2025 - Present</span>
+            <p>PM SHRI Kendriya Vidyalaya, Himmatnagar</p>
+            <p class="edu-desc">
+                I am currently studying in 7th standard and actively learning programming 
+                and web development along with my school education.
+            </p>
+        </div>
+
+        <div class="edu-card">
+            <h3>Primary Education</h3>
+            <span class="edu-year">2019 - 2025</span>
+            <p>PM SHRI Kendriya Vidyalaya, Himmatnagar</p>
+            <p class="edu-desc">
+                Completed primary education with strong interest in computers and technology.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ACADEMIC GUIDANCE (TUTION) ================= -->
+<section class="tuition-section">
+    <div class="container">
+        <h2 class="section-title text-center">Academic Guidance</h2>
+        <p class="section-subtitle text-center">Learning with expert mentorship</p>
+
+        <div class="tuition-wrapper">
+            
+            <!-- Guidance Image/Photo -->
+            <div class="tuition-image-box">
+                <img 
+                    src="{{ url_for('static', filename='photos/0f4e0ae5-d22c-4693-b581-7d19c6705d59.jpg') }}" 
+                    alt="Chintan Panchal Sir" 
+                    class="guidance-img">
+                <div class="image-label">Mr. Chintan Panchal</div>
+            </div>
+
+            <!-- Guidance Text Content -->
+            <div class="tuition-info">
+                <div class="institution-header">
+                    <span class="icon">📘</span>
+                    <h3>Chintan Panchal Classes</h3>
+                </div>
+                
+                <p>
+                    I gained valuable academic knowledge and discipline from 
+                    <strong>Chintan Panchal Classes</strong>. Under expert guidance, 
+                    I developed strong problem-solving skills and a focused approach to my studies.
+                </p>
+
+                <!-- Achievement Highlight -->
+                <div class="achievement-highlight">
+                    <div class="result-box">
+                        <span class="result-label">Class 6 Final Result</span>
+                        <span class="result-percentage">96.92%</span>
+                    </div>
+                    <p class="result-note">🎯 One of the top scorers in the academic year.</p>
+                </div>
+
+                <p class="mentorship-quote">
+                    "Proper guidance is the key to turning hard work into great results."
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ================= HOBBIES ================= -->
+<section class="hobbies">
+
+    <h2>My Hobbies</h2>
+    <p class="hobbies-subtitle">Things I enjoy doing in my free time</p>
+
+    <div class="hobbies-container">
+
+        <div class="hobby-card">
+            <h3>Coding 💻</h3>
+            <p>I love learning Python, HTML, and creating web projects.</p>
+        </div>
+
+        <div class="hobby-card">
+            <h3>Playing Games 🎮</h3>
+            <p>I enjoy playing strategy and adventure games in my free time.</p>
+        </div>
+
+        <div class="hobby-card">
+            <h3>Watching Tech Videos 📱</h3>
+            <p>I like learning new technology and programming concepts from videos.</p>
+        </div>
+
+        <div class="hobby-card">
+            <h3>Problem Solving 🧠</h3>
+            <p>I enjoy solving puzzles and improving my logical thinking skills.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= WHY CHOOSE ME ================= -->
+<section class="why-me">
+
+    <h2>Why Choose Me</h2>
+    <p class="why-subtitle">What makes me different</p>
+
+    <div class="why-container">
+
+        <div class="why-card">
+            <h3>💡 Creative Solutions</h3>
+            <p>I focus on building unique and modern designs that stand out.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>⚡ Fast Performance</h3>
+            <p>I create optimized websites that load quickly and run smoothly.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>📱 Responsive Design</h3>
+            <p>All my projects work perfectly on mobile, tablet, and desktop.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🔧 Clean Code</h3>
+            <p>I write structured and maintainable code for long-term use.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🚀 Continuous Learning</h3>
+            <p>I keep learning new technologies to improve my skills.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🤝 Reliable Support</h3>
+            <p>I help with updates and improvements even after project completion.</p>
+        </div>
+
+        
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo / About -->
+        <div class="footer-about">
+            <h2>Pratham</h2>
+            <p>Building modern web experiences with clean design and powerful backend.</p>
+        </div>
+ <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/projects">Projects</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+            <a href="/achievements">Achievements</a>
+        </div>
+
+        <!-- Social Media -->
+        <div class="footer-social">
+            <h3>Follow Me</h3>
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">📸</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Patel Pratham Ayushkumar. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

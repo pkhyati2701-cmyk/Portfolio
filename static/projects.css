@@ -1,0 +1,865 @@
+/* =========================================
+   GOOGLE FONT
+========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* =========================================
+   ROOT VARIABLES
+========================================= */
+:root{
+    --bg-dark:#050816;
+    --bg-card:#0f172a;
+    --primary:#38bdf8;
+    --secondary:#0ea5e9;
+    --white:#ffffff;
+    --light:#cbd5e1;
+    --gray:#94a3b8;
+    --border:rgba(255,255,255,0.08);
+
+    --shadow-blue:rgba(56,189,248,0.35);
+}
+
+/* =========================================
+   RESET
+========================================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:
+    radial-gradient(circle at top left,#0f172a 0%,#050816 60%);
+    color:var(--white);
+    overflow-x:hidden;
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#020617;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--primary);
+    border-radius:20px;
+}
+
+/* =========================================
+   NAVBAR
+========================================= */
+.navbar{
+    width:100%;
+    height:85px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 8%;
+
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    background:rgba(5,8,22,0.92);
+
+    backdrop-filter:blur(12px);
+
+    border-bottom:1px solid var(--border);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:800;
+    color:var(--primary);
+    letter-spacing:1px;
+}
+
+.nav-links{
+    display:flex;
+    gap:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--light);
+    font-weight:500;
+    position:relative;
+    transition:0.4s;
+}
+
+.nav-links a:hover{
+    color:var(--primary);
+}
+
+.nav-links a::after{
+    content:'';
+    position:absolute;
+    left:0;
+    bottom:-6px;
+
+    width:0%;
+    height:2px;
+
+    background:var(--primary);
+
+    transition:0.4s;
+}
+
+.nav-links a:hover::after{
+    width:100%;
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+.page-header{
+    padding:120px 8% 70px;
+    text-align:center;
+
+    animation:fadeDown 1s ease;
+}
+
+.page-header h1{
+    font-size:58px;
+    margin-bottom:18px;
+
+    background:linear-gradient(
+        90deg,
+        #ffffff,
+        var(--primary)
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.page-header p{
+    max-width:760px;
+    margin:auto;
+
+    color:var(--gray);
+
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* =========================================
+   PROJECTS SECTION
+========================================= */
+.projects{
+    padding:40px 8% 100px;
+}
+
+.project-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+}
+
+/* =========================================
+   PROJECT CARD
+========================================= */
+.project-card{
+    background:rgba(15,23,42,0.8);
+
+    border:1px solid var(--border);
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    position:relative;
+
+    transition:0.5s ease;
+
+    backdrop-filter:blur(14px);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+
+    animation:fadeUp 1s ease;
+}
+
+.project-card:hover{
+    transform:
+    translateY(-12px)
+    scale(1.02);
+
+    border-color:var(--primary);
+
+    box-shadow:
+    0 20px 40px var(--shadow-blue);
+}
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+.project-img{
+    width:100%;
+    height:240px;
+
+    object-fit:cover;
+
+    transition:0.6s ease;
+}
+
+.project-card:hover .project-img{
+    transform:scale(1.08);
+}
+
+/* =========================================
+   PROJECT CONTENT
+========================================= */
+.project-card h3{
+    font-size:26px;
+    color:var(--primary);
+
+    padding:28px 25px 12px;
+}
+
+.project-card p{
+    color:var(--light);
+
+    line-height:1.8;
+
+    font-size:15px;
+
+    padding:0 25px 20px;
+}
+
+/* =========================================
+   TAGS
+========================================= */
+.tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+
+    padding:0 25px 25px;
+}
+
+.tags span{
+    padding:10px 18px;
+
+    background:rgba(56,189,248,0.12);
+
+    border:1px solid rgba(56,189,248,0.25);
+
+    border-radius:40px;
+
+    color:var(--primary);
+
+    font-size:14px;
+    font-weight:500;
+
+    transition:0.4s;
+}
+
+.tags span:hover{
+    background:var(--primary);
+    color:#000;
+
+    transform:translateY(-3px);
+}
+
+/* =========================================
+   PROJECT BUTTON
+========================================= */
+.project-link{
+    display:inline-block;
+
+    margin:0 25px 30px;
+
+    padding:14px 28px;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+    color:#000;
+
+    font-weight:600;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    transition:0.4s ease;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.project-link:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 10px 25px var(--shadow-blue);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+.footer{
+    background:#020617;
+
+    border-top:1px solid var(--border);
+
+    margin-top:50px;
+}
+
+.footer-container{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(240px,1fr));
+
+    gap:40px;
+
+    padding:70px 8%;
+}
+
+.footer-about h2,
+.footer-links h3,
+.footer-social h3{
+    color:var(--primary);
+    margin-bottom:20px;
+}
+
+.footer-about p{
+    color:var(--gray);
+    line-height:1.8;
+}
+
+.footer-links{
+    display:flex;
+    flex-direction:column;
+}
+
+.footer-links a{
+    color:var(--light);
+
+    text-decoration:none;
+
+    margin-bottom:12px;
+
+    transition:0.4s;
+}
+
+.footer-links a:hover{
+    color:var(--primary);
+
+    transform:translateX(6px);
+}
+
+.social-icons{
+    display:flex;
+    gap:16px;
+}
+
+.social-icons a{
+    width:50px;
+    height:50px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:rgba(255,255,255,0.08);
+
+    text-decoration:none;
+
+    font-size:22px;
+
+    transition:0.5s ease;
+}
+
+.social-icons a:hover{
+    background:var(--primary);
+
+    transform:
+    translateY(-6px)
+    rotate(8deg);
+
+    box-shadow:
+    0 10px 25px var(--shadow-blue);
+}
+
+.footer-bottom{
+    text-align:center;
+
+    padding:22px;
+
+    border-top:1px solid var(--border);
+}
+
+.footer-bottom p{
+    color:var(--gray);
+}
+
+/* =========================================
+   FLOATING GLOW EFFECT
+========================================= */
+.project-card::before{
+    content:'';
+
+    position:absolute;
+    width:250px;
+    height:250px;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(56,189,248,0.18),
+        transparent 70%
+    );
+
+    top:-100px;
+    right:-100px;
+
+    transition:0.6s;
+}
+
+.project-card:hover::before{
+    transform:scale(1.3);
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(80px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeDown{
+
+    from{
+        opacity:0;
+        transform:translateY(-60px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes pulseGlow{
+
+    0%{
+        box-shadow:0 0 10px rgba(56,189,248,0.2);
+    }
+
+    50%{
+        box-shadow:0 0 25px rgba(56,189,248,0.4);
+    }
+
+    100%{
+        box-shadow:0 0 10px rgba(56,189,248,0.2);
+    }
+}
+
+.project-card{
+    animation:
+    fadeUp 1s ease,
+    pulseGlow 4s infinite;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+@media(max-width:992px){
+
+    .page-header h1{
+        font-size:46px;
+    }
+
+    .nav-links{
+        gap:18px;
+    }
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+
+        height:auto;
+
+        padding:20px;
+    }
+
+    .nav-links{
+        margin-top:15px;
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+    }
+
+    .page-header{
+        padding-top:100px;
+    }
+
+    .page-header h1{
+        font-size:40px;
+    }
+
+    .page-header p{
+        font-size:16px;
+    }
+}
+
+@media(max-width:500px){
+
+    .page-header h1{
+        font-size:34px;
+    }
+
+    .project-card h3{
+        font-size:22px;
+    }
+
+    .project-link{
+        width:calc(100% - 50px);
+        text-align:center;
+    }
+}
+
+/* =========================================
+   PROJECTS SECTION
+========================================= */
+
+.projects{
+    padding:120px 8%;
+
+    background:
+    linear-gradient(
+        135deg,
+        #050816,
+        #0f172a
+    );
+}
+
+/* =========================================
+   PROJECT GRID
+========================================= */
+
+.project-grid{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(320px,1fr));
+
+    gap:35px;
+}
+
+/* =========================================
+   PROJECT CARD
+========================================= */
+
+.project-card{
+    background:rgba(15,23,42,0.75);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    transition:0.5s ease;
+
+    backdrop-filter:blur(12px);
+
+    position:relative;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* Hover Effect */
+
+.project-card:hover{
+    transform:
+    translateY(-12px)
+    scale(1.02);
+
+    border-color:#38bdf8;
+
+    box-shadow:
+    0 20px 45px rgba(56,189,248,0.35);
+}
+
+/* =========================================
+   PROJECT IMAGE
+========================================= */
+
+.project-img{
+    width:100%;
+    height:240px;
+
+    object-fit:cover;
+
+    transition:0.5s ease;
+}
+
+.project-card:hover .project-img{
+    transform:scale(1.05);
+}
+
+/* =========================================
+   PROJECT CONTENT
+========================================= */
+
+.project-card h3{
+    color:#38bdf8;
+
+    font-size:26px;
+
+    margin:25px 25px 15px;
+}
+
+.project-card p{
+    color:#cbd5e1;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+    margin:0 25px 25px;
+}
+
+/* =========================================
+   TAGS
+========================================= */
+
+.tags{
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+    margin:0 25px 25px;
+}
+
+.tags span{
+    padding:8px 16px;
+
+    background:rgba(56,189,248,0.12);
+
+    border:1px solid rgba(56,189,248,0.25);
+
+    border-radius:50px;
+
+    color:#38bdf8;
+
+    font-size:13px;
+
+    font-weight:500;
+}
+
+/* =========================================
+   PROJECT BUTTON
+========================================= */
+
+.project-link{
+    display:inline-block;
+
+    margin:0 25px 30px;
+
+    padding:14px 28px;
+
+    
+
+    color:#000;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    transition:0.4s ease;
+
+    box-shadow:
+    0 10px 25px rgba(56,189,248,0.25);
+}
+
+.project-link:hover{
+    transform:
+    translateY(-5px);
+
+    box-shadow:
+    0 15px 35px rgba(56,189,248,0.4);
+}
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.page-header{
+    padding:170px 8% 100px;
+
+    text-align:center;
+
+    background:
+    linear-gradient(
+        135deg,
+        #050816,
+        #0f172a
+    );
+}
+
+.page-header h1{
+    font-size:64px;
+
+    margin-bottom:20px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #ffffff,
+        #38bdf8
+    );
+
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+}
+
+.page-header p{
+    max-width:700px;
+
+    margin:auto;
+
+    color:#cbd5e1;
+
+    font-size:18px;
+
+    line-height:1.9;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+/* ================= TABLET ================= */
+
+@media screen and (max-width:992px){
+
+    .page-header h1{
+        font-size:52px;
+    }
+
+    .project-grid{
+        grid-template-columns:
+        repeat(auto-fit,minmax(280px,1fr));
+    }
+
+    .project-img{
+        height:220px;
+    }
+}
+
+/* ================= MOBILE ================= */
+
+@media screen and (max-width:768px){
+
+    .projects{
+        padding:80px 5%;
+    }
+
+    .page-header{
+        padding:150px 5% 80px;
+    }
+
+    .page-header h1{
+        font-size:42px;
+    }
+
+    .page-header p{
+        font-size:15px;
+    }
+
+    .project-grid{
+        grid-template-columns:1fr;
+    }
+
+    .project-card h3{
+        font-size:22px;
+    }
+
+    .project-card p{
+        font-size:14px;
+    }
+
+    .project-link{
+        width:calc(100% - 50px);
+
+        text-align:center;
+    }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media screen and (max-width:500px){
+
+    .page-header h1{
+        font-size:34px;
+    }
+
+    .page-header p{
+        font-size:14px;
+    }
+
+    .project-img{
+        height:200px;
+    }
+
+    .project-card h3{
+        font-size:20px;
+    }
+
+    .tags span{
+        font-size:12px;
+
+        padding:7px 14px;
+    }
+
+    .project-link{
+        padding:12px 20px;
+    }
+}

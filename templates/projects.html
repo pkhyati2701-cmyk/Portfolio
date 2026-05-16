@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Pratham Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='projects.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='nav.css') }}">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <div class="logo">Pratham</div>
+
+    <!-- MENU BUTTON -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="nav-links">
+
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/services">Services</a>
+        <a href="/achievements">Achievements</a>
+        <a href="/contact">Contact</a>
+
+    </nav>
+
+</header>
+<!-- ================= PAGE HEADER ================= -->
+<section class="page-header">
+    <h1>My Projects</h1>
+    <p>
+        A collection of projects built using Python, Flask, and modern web technologies.
+    </p>
+</section>
+
+<!-- ================= PROJECTS SECTION ================= -->
+<section class="projects">
+
+    <div class="project-grid">
+
+        <!-- PROJECT 1 -->
+        <div class="project-card">
+
+            <img 
+                src="{{ url_for('static', filename='images/WhatsApp Image 2026-04-18 at 10.43.45 AM.jpeg') }}" 
+                alt="JavaScript Project"
+                class="project-img">
+
+            <h3>⚡ JavaScript Practicals</h3>
+
+            <p>
+                Learned how to make web pages interactive using JavaScript.
+                Practiced variables, functions, loops, events, and DOM manipulation
+                like form validation and dynamic content updates.
+            </p>
+
+            <div class="tags">
+                <span>JavaScript</span>
+                <span>DOM</span>
+                <span>Frontend</span>
+            </div>
+
+            <a href="#" class="project-link">View Project</a>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card">
+
+            <img 
+                src="{{ url_for('static', filename='images/9e8e63af-31b0-49c0-be13-bfd51a2c67bf.jpg') }}" 
+                alt="Python Flask Project"
+                class="project-img">
+
+            <h3>🐍 Python Flask Web App</h3>
+
+            <p>
+                Built web applications using Python and Flask.
+                Learned backend logic, routing, templates, and API basics
+                for creating dynamic web apps.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Backend</span>
+            </div>
+
+            <a href="#" class="project-link">View Project</a>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-card">
+
+            <img 
+                src="{{ url_for('static', filename='images/c1865547-f66a-485f-8afe-ce164a38c25e.jpg') }}" 
+                alt="HTML Project"
+                class="project-img">
+
+            <h3>🌐 HTML & CSS Practicals</h3>
+
+            <p>
+                Learned to structure and design web pages using HTML and CSS.
+                Worked with headings, layouts, images, lists, and responsive UI design.
+            </p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>UI Design</span>
+            </div>
+
+            <a href="#" class="project-link">View Project</a>
+        </div>
+
+        <!-- OLD CODE END -->
+
+        <!-- PROJECT 1 -->
+        <div class="project-card">
+
+            <img 
+                src="{{ url_for('static', filename='pic/883996ec-4bb7-4d54-b770-60b77ec8a83c.jpg') }}" 
+                alt="TechnoWeb Website"
+                class="project-img">
+
+            <h3>💻 TechnoWeb</h3>
+
+            <p>
+                TechnoWeb is a modern technology website designed with a clean UI,
+                responsive layout, and smooth animations. The project focuses on
+                frontend design and user experience using HTML, CSS, and JavaScript.
+            </p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+
+            <a href="#" class="project-link">View Project</a>
+        </div>
+
+        <!-- PROJECT 2 -->
+        <div class="project-card">
+
+            <img 
+                src="{{ url_for('static', filename='pic/a7c29fb3-c936-4cb0-add6-f2dd8b6a9b54.jpg') }}" 
+                alt="Apni Dukan Website"
+                class="project-img">
+
+            <h3>🛒 Apni Dukan</h3>
+
+            <p>
+                Apni Dukan is an e-commerce style website created to showcase
+                products with a responsive design, attractive product cards,
+                and user-friendly shopping interface.
+            </p>
+
+            <div class="tags">
+                <span>Frontend</span>
+                <span>E-Commerce</span>
+                <span>Responsive</span>
+            </div>
+
+            <a href="#" class="project-link">View Project</a>
+        </div>
+
+        <!-- PROJECT 3 -->
+        <div class="project-card">
+
+            <img 
+                src="{{ url_for('static', filename='pic/c872d268-e5e1-4890-a3fd-705ad97e1c37.jpg') }}" 
+                alt="Apki Email Website"
+                class="project-img">
+
+            <h3>📧 Apki Email</h3>
+
+            <p>
+                Apki Email is an email service inspired web application
+                focused on clean UI design, form handling, and responsive
+                layouts for a professional user experience.
+            </p>
+
+            <div class="tags">
+                <span>Flask</span>
+                <span>Python</span>
+                <span>Web App</span>
+            </div>
+
+            <a href="#" class="project-link">View Project</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo / About -->
+        <div class="footer-about">
+            <h2>Pratham</h2>
+            <p>Building modern web experiences with clean design and powerful backend.</p>
+        </div>
+
+       <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/projects">Projects</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+            <a href="/achievements">Achievements</a>
+        </div>
+
+
+        <!-- Social Media -->
+        <div class="footer-social">
+            <h3>Follow Me</h3>
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">📸</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Patel Pratham Ayushkumar. All Rights Reserved.</p>
+    </div>
+
+</footer>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

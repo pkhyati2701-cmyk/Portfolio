@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Pratham Portfolio</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='base.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='nav.css') }}">
+</head>
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <div class="logo">Pratham</div>
+
+    <!-- MENU BUTTON -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="nav-links">
+
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/services">Services</a>
+        <a href="/achievements">Achievements</a>
+        <a href="/contact">Contact</a>
+
+    </nav>
+
+</header>
+<!-- ================= HERO ABOUT SECTION ================= -->
+<main>
+
+<section class="about-page">
+
+    <div class="about-wrapper">
+
+        <!-- PROFILE IMAGE -->
+        <figure class="about-image">
+            <img 
+                src="{{ url_for('static', filename='images/WhatsApp Image 2025-12-31 at 6.40.00 PM.jpeg') }}" 
+                alt="Pratham Profile Picture"
+                class="profile-img">
+        </figure>
+
+        <!-- ABOUT CONTENT -->
+        <div class="about-content">
+
+            <h1>About Me</h1>
+
+            <p>
+                I’m <strong>Patel Pratham Ayushkumar</strong>, a passionate 
+                <span class="highlight-text">Python & Flask Developer</span> focused on building 
+                clean, scalable, and responsive web applications.
+            </p>
+
+            <p>
+                I enjoy transforming ideas into real-world digital products using 
+                modern UI design principles and efficient backend logic.
+            </p>
+
+            <p>
+                Currently, I am strengthening my full-stack development skills and exploring
+                modern technologies to grow as a professional software engineer.
+            </p>
+
+            <!-- CALL TO ACTION -->
+            <div class="about-buttons">
+                <a href="/projects" class="btn">View Projects</a>
+                <a href="/contact" class="btn-outline">Contact Me</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SKILLS SECTION ================= -->
+<section class="skills">
+
+    <div class="section-header">
+        <h2>Technical Skills</h2>
+        <p>Technologies I work with</p>
+    </div>
+
+    <div class="skills-grid">
+        <span class="skill">Python</span>
+        <span class="skill">Flask</span>
+        <span class="skill">HTML5</span>
+        <span class="skill">CSS3</span>
+        <span class="skill">JavaScript (Basics)</span>
+        <span class="skill">REST APIs</span>
+    </div>
+
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Logo / About -->
+        <div class="footer-about">
+            <h2>Pratham</h2>
+            <p>Building modern web experiences with clean design and powerful backend.</p>
+        </div>
+
+        <!-- Quick Links -->
+         <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/projects">Projects</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+            <a href="/achievements">Achievements</a>
+        </div>
+
+
+        <!-- Social Media -->
+        <div class="footer-social">
+            <h3>Follow Me</h3>
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">📸</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Patel Pratham Ayushkumar. All Rights Reserved.</p>
+    </div>
+
+</footer>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

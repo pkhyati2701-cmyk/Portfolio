@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Patel Pratham Ayushkumar | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/home.css">
+    </head>
+
+<body>
+
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+
+    <div class="logo">Pratham</div>
+
+    <!-- MENU BUTTON -->
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav class="nav-links" id="nav-links">
+
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/projects">Projects</a>
+        <a href="/services">Services</a>
+        <a href="/achievements">Achievements</a>
+        <a href="/contact">Contact</a>
+
+    </nav>
+
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+
+    <div class="hero-container">
+
+        <!-- HERO TEXT -->
+        <div class="hero-text reveal reveal-left">
+
+            <h1>Patel Pratham Ayushkumar</h1>
+
+            <h2>Python & Flask Developer</h2>
+
+            <p>
+                I build modern, scalable web applications with clean UI
+                and efficient backend architecture.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/projects" class="btn">View Projects</a>
+                <a href="/contact" class="btn-outline">Hire Me</a>
+            </div>
+
+        </div>
+
+        <!-- HERO IMAGE -->
+        <div class="hero-image reveal reveal-right">
+
+            <img 
+                src="{{ url_for('static', filename='images/WhatsApp Image 2025-12-31 at 6.40.00 PM.jpeg') }}" 
+                alt="Pratham Profile"
+                class="profile-img">
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ABOUT PREVIEW ================= -->
+<section class="about-preview">
+
+    <div class="about-container reveal">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a passionate Python & Flask developer focused on building
+            responsive, scalable, and user-friendly web applications.
+        </p>
+
+        <p>
+            I enjoy turning ideas into real-world digital solutions using clean UI,
+            structured backend logic, and modern development practices.
+        </p>
+
+        <!-- HIGHLIGHTS -->
+        <div class="about-highlights">
+
+            <div class="highlight reveal reveal-delay-1">
+                <h3>💻 Developer</h3>
+                <p>Flask & Python Web Applications</p>
+            </div>
+
+            <div class="highlight reveal reveal-delay-2">
+                <h3>🎨 UI Focused</h3>
+                <p>Clean, modern, responsive design</p>
+            </div>
+
+            <div class="highlight reveal reveal-delay-3">
+                <h3>🚀 Learner</h3>
+                <p>Always exploring new technologies</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+<section class="achievements">
+
+    <div class="achievements-container">
+
+        <h2 class="reveal">Achievements</h2>
+
+        <p class="subtitle reveal reveal-delay-1">
+            Highlights showcasing my analytical thinking,
+            learning ability, and technical growth.
+        </p>
+
+        <!-- ACHIEVEMENT CARDS -->
+        <div class="achievements-grid">
+
+            <div class="card reveal reveal-delay-1">
+                <h3>♟️ Chess Competitor</h3>
+                <p>
+                    Participated in chess tournaments, improving
+                    strategic thinking and planning skills.
+                </p>
+            </div>
+
+            <div class="card reveal reveal-delay-2">
+                <h3>🏆 Strategy Skills</h3>
+                <p>
+                    Developed strong decision-making and analytical
+                    abilities through competitive practice.
+                </p>
+            </div>
+
+            <div class="card reveal reveal-delay-3">
+                <h3>🧮 Abacus Excellence</h3>
+                <p>
+                    Achieved 2nd Runner-Up at National Level Abacus Competition 2023,
+                    demonstrating strong mental math and calculation speed.
+                </p>
+            </div>
+
+            <div class="card reveal reveal-delay-4">
+                <h3>⚡ Mental Math</h3>
+                <p>
+                    Improved memory and fast calculation skills
+                    with consistent daily practice.
+                </p>
+            </div>
+
+            <div class="card reveal reveal-delay-1">
+                <h3>💻 Web Development Projects</h3>
+                <p>
+                    Built multiple real-world projects using Python,
+                    Flask, HTML, and CSS with clean UI.
+                </p>
+            </div>
+
+            <div class="card reveal reveal-delay-2">
+                <h3>📚 Continuous Learning</h3>
+                <p>
+                    Actively learning modern technologies and improving
+                    full-stack development skills.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT CTA ================= -->
+<section class="contact-cta reveal">
+
+    <h2>Let’s Work Together</h2>
+
+    <p>
+        Have an idea? Let’s turn it into reality.
+    </p>
+
+    <a href="/contact" class="btn">Contact Me</a>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+
+
+
+    <div class="footer-container">
+
+        <!-- FOOTER ABOUT -->
+        <div class="footer-about">
+
+            <h2>Pratham</h2>
+
+            <p>
+                Building modern web experiences with clean design
+                and powerful backend.
+            </p>
+
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/projects">Projects</a>
+            <a href="/services">Services</a>
+            <a href="/contact">Contact</a>
+            <a href="/achievements">Achievements</a>
+
+        </div>
+
+        <!-- SOCIAL MEDIA -->
+        <div class="footer-social">
+
+            <h3>Follow Me</h3>
+
+            <div class="social-icons">
+                <a href="#">🌐</a>
+                <a href="#">💼</a>
+                <a href="#">🐙</a>
+                <a href="#">📸</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2026 Patel Pratham Ayushkumar. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
